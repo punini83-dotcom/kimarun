@@ -1,5 +1,6 @@
-import { Text, View, StyleSheet } from "react-native";
+import { StyleSheet, Text, View } from "react-native";
 
+// テストテスト
 export default function Index() {
   return (
     <View style={styles.container}>
